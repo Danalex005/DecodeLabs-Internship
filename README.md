@@ -1,9 +1,23 @@
-# Data Science Portfolio
+# DecodeLabs Internship – Data Science Portfolio
+
+This repository contains the data science and data analytics tasks I completed during my internship at DecodeLabs.
 
 ## Projects
 
-### Project 1
-Brief description of project 1.
+### Task 1 – Data Analytics Fundamentals
+- Performed exploratory data analysis on a business dataset.
+- Used Python, Pandas, and NumPy.
+- Cleaned and analyzed data to identify key insights.
 
-### Project 2
-Brief description of project 2.
+### Task 2 – Company Data Analysis
+- Conducted data cleaning and visualization.
+- Generated business insights from company data.
+- Used Google Colab and Python libraries for analysis.
+
+## Tools Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Google Colab
+- GitHub
